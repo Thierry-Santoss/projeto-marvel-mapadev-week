@@ -1,0 +1,54 @@
+.selecao-de-personagens {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    & .personagem-grande {
+        text-align: center;
+        width: 30%;
+        height: 70vh;
+        position: relative;
+
+        & img {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        & .nome::before {
+            content: '';
+            height: 30px;
+            width: 100%;
+            position: absolute;
+            bottom: -30px;
+            left: 0;
+        }
+
+        & .nome {
+            & h2 {
+                color: var(--cor-padrao);
+                font-family: 'command', sans-serif;
+                position: absolute;
+                bottom: -15px;
+                width: 100%;
+                font-size: 27px;
+            }
+        }
+
+
+    }
+
+    & .personagem-grande.personagem-jogador-1 {
+        & .nome::before{
+            background-color: var(--cor-azul-principal);
+        }
+    }
+
+    & .personagem-grande.personagem-jogador-2 {
+        & .nome::before{
+            background-color: var(--cor-vermelha-principal);
+        }
+    }
+
+}

@@ -1,0 +1,77 @@
+.selecao-de-personagens {
+    & .lista-de-personagens {
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 600px;
+        justify-content: center;
+        gap: 12px;
+
+        & .personagem {
+            border: 2px solid var(--cor-padrao);
+            background-color: var(--cor-padrao);
+            width: 30%;
+            height: 160px;
+            cursor: pointer;
+            z-index: 2;
+            border-radius: 5px;
+            position: relative;
+            transition: 0.15s ease-in-out;
+
+            & img {
+                width: 100%;
+                height: 100%;
+                border-radius: 5px;
+            }
+
+            & .tag {
+                display: none;
+                font-family: 'Times New Roman', Times, serif;
+                position: absolute;
+                top: 5px;
+                left: 5px;
+                
+            }
+        }
+
+        & .personagem.jogador-1-selecionado {
+            border: 2px solid var(--cor-azul-media);
+            animation: c-glowing-blue .3s ease-in-out infinite;
+            animation-direction: alternate;
+
+            & .tag {
+                display: block;
+                color: var(--cor-azul-media);
+                transition: opaciy .3 ease-in-out;
+                animation: text-glowing-blue .3s ease-in-out infinite;
+                animation-direction: alternate;
+
+            }
+            
+        }
+
+        
+        & .personagem:hover {
+            animation: c-glowing-blue .3s ease-in-out infinite;
+            animation-direction: alternate;
+            transform: scale(1.07);
+            z-index: 2;
+        }
+        
+        & .personagem.jogador-2-selecionado {
+            border: 2px solid var(--cor-vermelha-fraca);
+            animation: c-glowing-red .3s ease-in-out infinite;
+            animation-direction: alternate;
+
+            & .tag {
+                display: block;
+                color: var(--cor-vermelha-fraca);
+                transition: opaciy .3 ease-in-out;
+                animation: text-glowing-red .3s ease-in-out infinite;
+                animation-direction: alternate;
+            }
+            
+        }
+
+
+    }
+}

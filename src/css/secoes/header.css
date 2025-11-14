@@ -1,0 +1,13 @@
+.cabecalho {
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+
+  & .titulo {
+    color: var(--cor-titulo-fraco);
+    text-transform: uppercase;
+    font-size: 52px;
+    line-height: 102px;
+    -webkit-text-stroke: 2px var(--cor-titulo-forte);
+  }
+}
